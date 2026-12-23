@@ -1,0 +1,4 @@
+16:50:44 START case1_diff__altpq__cutting_plane__P19dBm__E0.2J__D20Mb
+16:50:44 [JAPQ] it=1 E=29422.289 (fly 21693.8, hover 7728.5) feas=True t_pq=0.0s
+16:50:44 [JAPQ] it=2: serving order unchanged/repeated -> converged
+16:50:44 DONE case1_diff__altpq__cutting_plane__P19dBm__E0.2J__D20Mb E=29422.289 J feasible=True runtime=0.1s

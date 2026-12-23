@@ -1,0 +1,38 @@
+16:50:57 START case1_diff__seqps__cutting_plane__P23dBm__E0.5J__D20Mb
+16:51:03   seqPS sweep=1 f=22299.5347 fevals=588
+16:51:06   seqPS sweep=2 f=21772.0966 fevals=1189
+16:51:10   seqPS sweep=3 f=21708.1629 fevals=1826
+16:51:13   seqPS sweep=4 f=21659.8401 fevals=2439
+16:51:16   seqPS sweep=5 f=21624.0932 fevals=3079
+16:51:19   seqPS sweep=6 f=21597.7973 fevals=3714
+16:51:23   seqPS sweep=7 f=21578.5383 fevals=4337
+16:51:27   seqPS sweep=8 f=21564.4776 fevals=4994
+16:51:30   seqPS sweep=9 f=21554.4893 fevals=5603
+16:51:34   seqPS sweep=10 f=21547.7088 fevals=6198
+16:51:37   seqPS sweep=11 f=21543.3541 fevals=6783
+16:51:41   seqPS sweep=12 f=21540.5974 fevals=7388
+16:51:45   seqPS sweep=13 f=21538.7813 fevals=7972
+16:51:53   seqPS sweep=14 f=21537.2044 fevals=8572
+16:51:58   seqPS sweep=15 f=21534.9305 fevals=9150
+16:52:02   seqPS sweep=16 f=21533.6836 fevals=9736
+16:52:05   seqPS sweep=17 f=21532.4902 fevals=10313
+16:52:09   seqPS sweep=18 f=21531.6672 fevals=10907
+16:52:13   seqPS sweep=19 f=21530.9819 fevals=11498
+16:52:16   seqPS sweep=20 f=21530.4637 fevals=12075
+16:52:19   seqPS sweep=21 f=21530.0528 fevals=12645
+16:52:23   seqPS sweep=22 f=21529.7094 fevals=13208
+16:52:26   seqPS sweep=23 f=21529.4519 fevals=13772
+16:52:29   seqPS sweep=24 f=21529.2613 fevals=14342
+16:52:33   seqPS sweep=25 f=21529.0786 fevals=14912
+16:52:36   seqPS sweep=26 f=21528.9566 fevals=15476
+16:52:40   seqPS sweep=27 f=21528.8381 fevals=16043
+16:52:43   seqPS sweep=28 f=21528.7502 fevals=16600
+16:52:47   seqPS sweep=29 f=21528.6773 fevals=17170
+16:52:50   seqPS sweep=30 f=21528.6332 fevals=17713
+16:52:53   seqPS sweep=31 f=21528.5761 fevals=18259
+16:52:56   seqPS sweep=32 f=21528.5472 fevals=18799
+16:53:00   seqPS sweep=33 f=21528.5047 fevals=19344
+16:53:03   seqPS sweep=34 f=21528.4905 fevals=19879
+16:53:03 [JAPQ] it=1 E=21528.491 (fly 13793.2, hover 7735.3) feas=True t_pq=126.0s
+16:53:03 [JAPQ] it=2: serving order unchanged/repeated -> converged
+16:53:03 DONE case1_diff__seqps__cutting_plane__P23dBm__E0.5J__D20Mb E=21528.491 J feasible=True runtime=126.0s

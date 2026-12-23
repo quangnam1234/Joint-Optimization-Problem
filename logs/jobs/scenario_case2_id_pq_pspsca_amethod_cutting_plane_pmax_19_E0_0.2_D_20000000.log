@@ -1,0 +1,35 @@
+16:52:09 START case2_id__pspsca__cutting_plane__P19dBm__E0.2J__D20Mb
+16:52:09   PS it=10 nfev=27 mesh=2.50e-01 f=5404.5170
+16:52:09   PS it=20 nfev=54 mesh=2.50e-01 f=3837.5202
+16:52:09   PS it=30 nfev=113 mesh=2.50e-01 f=3535.2412
+16:52:10   PS it=40 nfev=187 mesh=2.50e-01 f=3219.7457
+16:52:10   PS it=50 nfev=263 mesh=6.25e-02 f=3102.4856
+16:52:10   PS it=60 nfev=341 mesh=1.56e-02 f=3058.4960
+16:52:11   PS it=70 nfev=413 mesh=3.91e-03 f=3049.8779
+16:52:11   PS it=80 nfev=478 mesh=3.91e-03 f=3045.4737
+16:52:11   PS it=90 nfev=551 mesh=9.77e-04 f=3043.9457
+16:52:12   PS it=100 nfev=621 mesh=2.44e-04 f=3043.5473
+16:52:12   PS it=110 nfev=688 mesh=2.44e-04 f=3043.3932
+16:52:12   PS it=120 nfev=762 mesh=6.10e-05 f=3043.3384
+16:52:13   PS it=130 nfev=834 mesh=1.53e-05 f=3043.3146
+16:52:13   PS it=140 nfev=900 mesh=3.81e-06 f=3043.3079
+16:52:13   PS it=150 nfev=968 mesh=3.81e-06 f=3043.3044
+16:52:14 [JAPQ] it=1 E=3043.304 (fly 0.0, hover 3043.3) feas=True t_pq=4.8s
+16:52:14   PS it=10 nfev=25 mesh=2.50e-01 f=5404.5170
+16:52:14   PS it=20 nfev=54 mesh=2.50e-01 f=3837.5202
+16:52:14   PS it=30 nfev=109 mesh=2.50e-01 f=3535.2412
+16:52:14   PS it=40 nfev=183 mesh=2.50e-01 f=3219.7457
+16:52:15   PS it=50 nfev=259 mesh=6.25e-02 f=3102.4857
+16:52:15   PS it=60 nfev=337 mesh=1.56e-02 f=3058.4960
+16:52:16   PS it=70 nfev=411 mesh=3.91e-03 f=3049.8779
+16:52:16   PS it=80 nfev=476 mesh=3.91e-03 f=3045.4737
+16:52:16   PS it=90 nfev=549 mesh=9.77e-04 f=3043.9458
+16:52:17   PS it=100 nfev=621 mesh=2.44e-04 f=3043.5473
+16:52:17   PS it=110 nfev=690 mesh=2.44e-04 f=3043.3932
+16:52:17   PS it=120 nfev=762 mesh=6.10e-05 f=3043.3384
+16:52:18   PS it=130 nfev=835 mesh=1.53e-05 f=3043.3146
+16:52:18   PS it=140 nfev=904 mesh=3.81e-06 f=3043.3079
+16:52:18   PS it=150 nfev=972 mesh=3.81e-06 f=3043.3044
+16:52:18 [JAPQ] it=2 E=3043.304 (fly 0.0, hover 3043.3) feas=True t_pq=4.8s
+16:52:18 [JAPQ] it=3: serving order unchanged/repeated -> converged
+16:52:18 DONE case2_id__pspsca__cutting_plane__P19dBm__E0.2J__D20Mb E=3043.304 J feasible=True runtime=9.5s

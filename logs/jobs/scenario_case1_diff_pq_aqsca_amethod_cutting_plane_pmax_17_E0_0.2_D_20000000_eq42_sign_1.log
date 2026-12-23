@@ -1,0 +1,24 @@
+16:54:47 START case1_diff__aqsca__cutting_plane__P17dBm__E0.2J__D20Mb__eq42printed
+/home/students/Documents/nguyenquangnam/JointOptimization/reproduction_wang2022/src/uavdc/pq_solvers.py:217: RuntimeWarning: invalid value encountered in sqrt
+  y = min(y + min(np.sqrt(8 * C.AQSCA_CUT_RTOL * h / h2), C.AQSCA_CUT_MAX_STEP), Y_CAP)
+Traceback (most recent call last):
+  File "/home/students/Documents/nguyenquangnam/JointOptimization/reproduction_wang2022/experiments/run_job.py", line 58, in <module>
+    main()
+  File "/home/students/Documents/nguyenquangnam/JointOptimization/reproduction_wang2022/experiments/run_job.py", line 46, in main
+    res = japq(prm, W, s, e, pq=a.pq, a_method=a.amethod, log=log, eq42_sign=a.eq42_sign)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/students/Documents/nguyenquangnam/JointOptimization/reproduction_wang2022/src/uavdc/japq.py", line 39, in japq
+    P, Q, info = pq_fn(Wo, start, end, log=log)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/students/Documents/nguyenquangnam/JointOptimization/reproduction_wang2022/src/uavdc/japq.py", line 19, in <lambda>
+    pq_fn = {"pspsca": S.pspsca, "aqsca": lambda *a, **k: S.aqsca(*a, eq42_sign=eq42_sign, **k),
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/students/Documents/nguyenquangnam/JointOptimization/reproduction_wang2022/src/uavdc/pq_solvers.py", line 261, in aqsca
+    A.value = np.maximum(S, 0.0); Bc.value = I
+    ^^^^^^^
+  File "/home/students/Documents/nguyenquangnam/JointOptimization/reproduction_wang2022/.venv/lib/python3.12/site-packages/cvxpy/expressions/leaf.py", line 562, in value
+    self.save_value(self._validate_value(val))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/students/Documents/nguyenquangnam/JointOptimization/reproduction_wang2022/.venv/lib/python3.12/site-packages/cvxpy/expressions/leaf.py", line 691, in _validate_value
+    raise ValueError(
+ValueError: Parameter value must be nonnegative.

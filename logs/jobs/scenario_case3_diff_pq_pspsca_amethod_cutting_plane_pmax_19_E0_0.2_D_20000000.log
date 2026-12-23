@@ -1,0 +1,52 @@
+16:52:58 START case3_diff__pspsca__cutting_plane__P19dBm__E0.2J__D20Mb
+16:52:58   PS it=10 nfev=88 mesh=1.00e+00 f=23094.1589
+16:52:59   PS it=20 nfev=199 mesh=2.50e-01 f=22918.6570
+16:52:59   PS it=30 nfev=305 mesh=2.50e-01 f=22598.6418
+16:53:00   PS it=40 nfev=435 mesh=2.50e-01 f=22398.0442
+16:53:01   PS it=50 nfev=641 mesh=6.25e-02 f=22363.4561
+16:53:02   PS it=60 nfev=838 mesh=6.25e-02 f=22303.1966
+16:53:03   PS it=70 nfev=1042 mesh=1.56e-02 f=22278.4718
+16:53:04   PS it=80 nfev=1228 mesh=1.56e-02 f=22272.6873
+16:53:05   PS it=90 nfev=1454 mesh=1.56e-02 f=22271.0149
+16:53:06   PS it=100 nfev=1660 mesh=1.56e-02 f=22268.1034
+16:53:07   PS it=110 nfev=1874 mesh=3.91e-03 f=22264.5002
+16:53:08   PS it=120 nfev=2123 mesh=3.91e-03 f=22259.9009
+16:53:09   PS it=130 nfev=2323 mesh=9.77e-04 f=22257.9874
+16:53:10   PS it=140 nfev=2530 mesh=9.77e-04 f=22257.7153
+16:53:11   PS it=150 nfev=2766 mesh=9.77e-04 f=22257.2349
+16:53:12   PS it=160 nfev=2968 mesh=2.44e-04 f=22257.0292
+16:53:13   PS it=170 nfev=3179 mesh=2.44e-04 f=22256.8574
+16:53:14   PS it=180 nfev=3375 mesh=6.10e-05 f=22256.7932
+16:53:15   PS it=190 nfev=3552 mesh=6.10e-05 f=22256.7490
+16:53:16   PS it=200 nfev=3754 mesh=1.53e-05 f=22256.7371
+16:53:17   PS it=210 nfev=3955 mesh=3.81e-06 f=22256.7317
+16:53:18   PS it=220 nfev=4153 mesh=3.81e-06 f=22256.7305
+/home/students/Documents/nguyenquangnam/JointOptimization/reproduction_wang2022/src/uavdc/pq_solvers.py:52: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  self.prob.solve(solver=SOLVER)
+16:53:19   PS it=230 nfev=4342 mesh=3.81e-06 f=22256.7290
+16:53:19 [JAPQ] it=1 E=22256.729 (fly 13098.4, hover 9158.3) feas=True t_pq=21.5s
+16:53:20   PS it=10 nfev=85 mesh=1.00e+00 f=23094.1589
+16:53:20   PS it=20 nfev=196 mesh=2.50e-01 f=22918.6571
+16:53:21   PS it=30 nfev=307 mesh=2.50e-01 f=22598.6418
+16:53:21   PS it=40 nfev=450 mesh=2.50e-01 f=22396.5262
+16:53:22   PS it=50 nfev=663 mesh=6.25e-02 f=22358.7671
+16:53:24   PS it=60 nfev=864 mesh=6.25e-02 f=22303.1966
+16:53:25   PS it=70 nfev=1067 mesh=1.56e-02 f=22278.8245
+16:53:25   PS it=80 nfev=1247 mesh=1.56e-02 f=22272.6873
+16:53:27   PS it=90 nfev=1482 mesh=1.56e-02 f=22271.0149
+16:53:28   PS it=100 nfev=1692 mesh=1.56e-02 f=22268.1034
+16:53:29   PS it=110 nfev=1906 mesh=3.91e-03 f=22264.5002
+16:53:31   PS it=120 nfev=2164 mesh=3.91e-03 f=22259.9009
+16:53:33   PS it=130 nfev=2364 mesh=9.77e-04 f=22257.9873
+16:53:35   PS it=140 nfev=2585 mesh=9.77e-04 f=22257.7153
+16:53:38   PS it=150 nfev=2828 mesh=9.77e-04 f=22257.2349
+16:53:40   PS it=160 nfev=3035 mesh=2.44e-04 f=22257.0075
+16:53:42   PS it=170 nfev=3247 mesh=2.44e-04 f=22256.8515
+16:53:45   PS it=180 nfev=3446 mesh=6.10e-05 f=22256.7904
+16:53:46   PS it=190 nfev=3622 mesh=6.10e-05 f=22256.7489
+16:53:49   PS it=200 nfev=3826 mesh=1.53e-05 f=22256.7367
+16:53:51   PS it=210 nfev=4026 mesh=3.81e-06 f=22256.7316
+16:53:53   PS it=220 nfev=4206 mesh=3.81e-06 f=22256.7298
+16:53:55 [JAPQ] it=2 E=22256.729 (fly 13098.4, hover 9158.3) feas=True t_pq=35.7s
+16:53:55 [JAPQ] it=3: serving order unchanged/repeated -> converged
+16:53:55 DONE case3_diff__pspsca__cutting_plane__P19dBm__E0.2J__D20Mb E=22256.729 J feasible=True runtime=57.3s

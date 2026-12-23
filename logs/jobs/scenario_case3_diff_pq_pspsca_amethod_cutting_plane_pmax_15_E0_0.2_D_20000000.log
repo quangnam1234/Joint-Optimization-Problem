@@ -1,0 +1,6 @@
+16:52:56 START case3_diff__pspsca__cutting_plane__P15dBm__E0.2J__D20Mb
+16:52:59   PS it=10 nfev=181 mesh=9.77e-04 f=23682.8211
+16:53:01   PS it=20 nfev=381 mesh=9.54e-07 f=23682.8211
+16:53:01 [JAPQ] it=1 E=23682.821 (fly 11628.8, hover 12054.1) feas=True t_pq=4.9s
+16:53:01 [JAPQ] it=2: serving order unchanged/repeated -> converged
+16:53:01 DONE case3_diff__pspsca__cutting_plane__P15dBm__E0.2J__D20Mb E=23682.821 J feasible=True runtime=4.9s

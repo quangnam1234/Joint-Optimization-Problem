@@ -1,0 +1,9 @@
+16:51:49 START case1_id__pspsca__cutting_plane__P15dBm__E0.2J__D20Mb
+16:51:52   PS it=10 nfev=134 mesh=6.25e-02 f=24808.3039
+16:51:55   PS it=20 nfev=322 mesh=3.91e-03 f=24807.3375
+16:51:59   PS it=30 nfev=499 mesh=2.44e-04 f=24807.3144
+16:52:02   PS it=40 nfev=687 mesh=1.53e-05 f=24807.2845
+16:52:03   PS it=50 nfev=879 mesh=9.54e-07 f=24807.2811
+16:52:03 [JAPQ] it=1 E=24807.281 (fly 8895.5, hover 15911.8) feas=True t_pq=14.0s
+16:52:03 [JAPQ] it=2: serving order unchanged/repeated -> converged
+16:52:03 DONE case1_id__pspsca__cutting_plane__P15dBm__E0.2J__D20Mb E=24807.281 J feasible=True runtime=14.1s

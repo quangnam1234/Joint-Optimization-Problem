@@ -1,0 +1,7 @@
+16:50:52 START case1_diff__seqps__cutting_plane__P17dBm__E0.5J__D20Mb
+/home/students/Documents/nguyenquangnam/JointOptimization/reproduction_wang2022/src/uavdc/pq_solvers.py:52: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  self.prob.solve(solver=SOLVER)
+16:50:56   seqPS sweep=1 f=22394.5091 fevals=401
+16:50:56 [JAPQ] it=1 E=22394.509 (fly 10673.5, hover 11721.0) feas=True t_pq=4.1s
+16:50:56 [JAPQ] it=2: serving order unchanged/repeated -> converged
+16:50:56 DONE case1_diff__seqps__cutting_plane__P17dBm__E0.5J__D20Mb E=22394.509 J feasible=True runtime=4.1s

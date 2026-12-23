@@ -1,0 +1,7 @@
+,15 dBm,17 dBm,19 dBm,21 dBm,23 dBm,25 dBm
+AQSCA algorithm,2.59,2.55,1.45,1.42,1.35,1.38
+PSPSCA algorithm,12.19,50.0,34.56,77.78,72.93,77.22
+Sequential pattern search,19.11,42.36,129.81,261.9,317.68,262.18
+AQSCA algorithm (paper),27.7,27.2,23.86,26.28,26.61,26.56
+PSPSCA algorithm (paper),110.0,2658.9,2654.8,4923.9,4923.6,5357.4
+Sequential pattern search (paper),658.47,2321.4,13340.0,4699.7,4954.9,4729.5

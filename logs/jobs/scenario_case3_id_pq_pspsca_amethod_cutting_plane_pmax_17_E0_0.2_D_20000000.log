@@ -1,0 +1,41 @@
+16:52:23 START case3_id__pspsca__cutting_plane__P17dBm__E0.2J__D20Mb
+16:52:24   PS it=10 nfev=78 mesh=2.50e-01 f=23607.4775
+16:52:26   PS it=20 nfev=237 mesh=6.25e-02 f=23470.9396
+16:52:27   PS it=30 nfev=386 mesh=1.56e-02 f=23434.3424
+16:52:29   PS it=40 nfev=547 mesh=3.91e-03 f=23428.6493
+16:52:31   PS it=50 nfev=700 mesh=1.56e-02 f=23418.8798
+16:52:33   PS it=60 nfev=873 mesh=1.56e-02 f=23405.8404
+16:52:35   PS it=70 nfev=1048 mesh=1.56e-02 f=23399.2710
+16:52:37   PS it=80 nfev=1207 mesh=1.56e-02 f=23392.7025
+16:52:39   PS it=90 nfev=1382 mesh=1.56e-02 f=23383.1627
+16:52:41   PS it=100 nfev=1564 mesh=3.91e-03 f=23377.3524
+16:52:43   PS it=110 nfev=1757 mesh=3.91e-03 f=23374.8970
+16:52:45   PS it=120 nfev=1936 mesh=9.77e-04 f=23373.6319
+16:52:47   PS it=130 nfev=2141 mesh=9.77e-04 f=23373.2953
+16:52:49   PS it=140 nfev=2320 mesh=2.44e-04 f=23372.8011
+16:52:51   PS it=150 nfev=2497 mesh=2.44e-04 f=23372.6452
+16:52:53   PS it=160 nfev=2692 mesh=6.10e-05 f=23372.5411
+16:52:55   PS it=170 nfev=2879 mesh=1.53e-05 f=23372.5270
+16:52:57   PS it=180 nfev=3093 mesh=3.81e-06 f=23372.5166
+16:52:57 [JAPQ] it=1 E=23372.516 (fly 12353.8, hover 11018.7) feas=True t_pq=34.2s
+16:52:58   PS it=10 nfev=80 mesh=2.50e-01 f=23607.4775
+16:52:58   PS it=20 nfev=248 mesh=6.25e-02 f=23470.9396
+16:52:59   PS it=30 nfev=399 mesh=1.56e-02 f=23434.3424
+16:53:00   PS it=40 nfev=564 mesh=3.91e-03 f=23428.6493
+16:53:01   PS it=50 nfev=724 mesh=1.56e-02 f=23418.8798
+16:53:02   PS it=60 nfev=900 mesh=1.56e-02 f=23405.8404
+16:53:02   PS it=70 nfev=1075 mesh=1.56e-02 f=23399.2710
+16:53:03   PS it=80 nfev=1242 mesh=1.56e-02 f=23392.7025
+16:53:04   PS it=90 nfev=1419 mesh=1.56e-02 f=23383.1627
+16:53:05   PS it=100 nfev=1597 mesh=3.91e-03 f=23377.3524
+16:53:06   PS it=110 nfev=1794 mesh=3.91e-03 f=23374.7586
+16:53:07   PS it=120 nfev=1974 mesh=9.77e-04 f=23373.6319
+16:53:08   PS it=130 nfev=2187 mesh=9.77e-04 f=23373.2953
+16:53:09   PS it=140 nfev=2369 mesh=2.44e-04 f=23372.7637
+16:53:10   PS it=150 nfev=2546 mesh=2.44e-04 f=23372.6453
+16:53:11   PS it=160 nfev=2744 mesh=6.10e-05 f=23372.5411
+16:53:12   PS it=170 nfev=2929 mesh=1.53e-05 f=23372.5270
+16:53:13   PS it=180 nfev=3146 mesh=3.81e-06 f=23372.5166
+16:53:13 [JAPQ] it=2 E=23372.516 (fly 12353.8, hover 11018.7) feas=True t_pq=16.0s
+16:53:13 [JAPQ] it=2: energy unchanged -> converged
+16:53:13 DONE case3_id__pspsca__cutting_plane__P17dBm__E0.2J__D20Mb E=23372.516 J feasible=True runtime=50.2s

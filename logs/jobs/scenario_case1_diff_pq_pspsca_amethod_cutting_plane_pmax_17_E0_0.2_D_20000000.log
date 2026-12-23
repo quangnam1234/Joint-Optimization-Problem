@@ -1,0 +1,49 @@
+16:50:44 START case1_diff__pspsca__cutting_plane__P17dBm__E0.2J__D20Mb
+16:50:44   PS it=10 nfev=63 mesh=2.50e-01 f=23433.8169
+16:50:45   PS it=20 nfev=208 mesh=6.25e-02 f=23175.7947
+16:50:46   PS it=30 nfev=365 mesh=6.25e-02 f=23149.9581
+16:50:47   PS it=40 nfev=521 mesh=6.25e-02 f=23096.8371
+16:50:48   PS it=50 nfev=703 mesh=1.56e-02 f=23086.9116
+16:50:49   PS it=60 nfev=894 mesh=3.91e-03 f=23084.0465
+16:50:51   PS it=70 nfev=1086 mesh=9.77e-04 f=23083.6937
+16:50:52   PS it=80 nfev=1280 mesh=9.77e-04 f=23083.4398
+16:50:53   PS it=90 nfev=1471 mesh=9.77e-04 f=23083.2389
+16:50:54   PS it=100 nfev=1651 mesh=9.77e-04 f=23083.1885
+16:50:55   PS it=110 nfev=1851 mesh=2.44e-04 f=23083.1490
+16:50:56   PS it=120 nfev=2020 mesh=9.77e-04 f=23083.1057
+16:50:57   PS it=130 nfev=2217 mesh=9.77e-04 f=23083.0825
+16:50:58   PS it=140 nfev=2397 mesh=2.44e-04 f=23083.0364
+16:51:00   PS it=150 nfev=2590 mesh=2.44e-04 f=23082.8828
+16:51:01   PS it=160 nfev=2767 mesh=2.44e-04 f=23082.8545
+16:51:02   PS it=170 nfev=2946 mesh=2.44e-04 f=23082.8465
+16:51:03   PS it=180 nfev=3145 mesh=2.44e-04 f=23082.8288
+16:51:04   PS it=190 nfev=3325 mesh=2.44e-04 f=23082.8235
+16:51:05   PS it=200 nfev=3514 mesh=2.44e-04 f=23082.8113
+16:51:06   PS it=210 nfev=3703 mesh=2.44e-04 f=23082.8039
+16:51:07   PS it=220 nfev=3874 mesh=2.44e-04 f=23082.7781
+16:51:09   PS it=230 nfev=4063 mesh=2.44e-04 f=23082.7748
+16:51:10   PS it=240 nfev=4263 mesh=6.10e-05 f=23082.7719
+16:51:11   PS it=250 nfev=4442 mesh=2.44e-04 f=23082.7674
+16:51:12   PS it=260 nfev=4642 mesh=6.10e-05 f=23082.7659
+16:51:13   PS it=270 nfev=4832 mesh=6.10e-05 f=23082.7631
+16:51:14   PS it=280 nfev=5001 mesh=2.44e-04 f=23082.7619
+16:51:15   PS it=290 nfev=5201 mesh=6.10e-05 f=23082.7608
+16:51:16   PS it=300 nfev=5387 mesh=6.10e-05 f=23082.7573
+16:51:18   PS it=310 nfev=5567 mesh=6.10e-05 f=23082.7569
+16:51:19   PS it=320 nfev=5767 mesh=1.53e-05 f=23082.7567
+16:51:20   PS it=330 nfev=5944 mesh=6.10e-05 f=23082.7565
+16:51:21   PS it=340 nfev=6136 mesh=1.53e-05 f=23082.7564
+16:51:22   PS it=350 nfev=6313 mesh=6.10e-05 f=23082.7563
+16:51:23   PS it=360 nfev=6513 mesh=1.53e-05 f=23082.7562
+16:51:24   PS it=370 nfev=6690 mesh=1.53e-05 f=23082.7550
+16:51:26   PS it=380 nfev=6878 mesh=1.53e-05 f=23082.7549
+16:51:27   PS it=390 nfev=7069 mesh=1.53e-05 f=23082.7549
+16:51:28   PS it=400 nfev=7259 mesh=1.53e-05 f=23082.7549
+16:51:29   PS it=410 nfev=7461 mesh=3.81e-06 f=23082.7548
+16:51:30   PS it=420 nfev=7644 mesh=3.81e-06 f=23082.7533
+16:51:31   PS it=430 nfev=7832 mesh=3.81e-06 f=23082.7532
+16:51:32   PS it=440 nfev=8032 mesh=3.81e-06 f=23082.7532
+16:51:34   PS it=450 nfev=8224 mesh=9.54e-07 f=23082.7532
+16:51:34 [JAPQ] it=1 E=23082.753 (fly 12060.8, hover 11021.9) feas=True t_pq=50.0s
+16:51:34 [JAPQ] it=2: serving order unchanged/repeated -> converged
+16:51:34 DONE case1_diff__pspsca__cutting_plane__P17dBm__E0.2J__D20Mb E=23082.753 J feasible=True runtime=50.0s

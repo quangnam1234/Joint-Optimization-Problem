@@ -1,0 +1,8 @@
+16:54:14 START case3_diff__aqsca__cutting_plane__P23dBm__E0.2J__D20Mb
+16:54:15 [JAPQ] it=1 E=22028.785 (fly 12318.3, hover 9710.5) feas=True t_pq=0.7s
+16:54:16 [JAPQ] it=2 E=22028.735 (fly 12317.8, hover 9710.9) feas=True t_pq=0.6s
+16:54:16 [JAPQ] it=3 E=22028.741 (fly 12317.9, hover 9710.9) feas=True t_pq=0.6s
+16:54:17 [JAPQ] it=4 E=22028.741 (fly 12317.9, hover 9710.9) feas=True t_pq=0.6s
+16:54:17 [JAPQ] it=5 E=22028.741 (fly 12317.9, hover 9710.9) feas=True t_pq=0.6s
+16:54:17 [JAPQ] it=5: energy unchanged -> converged
+16:54:17 DONE case3_diff__aqsca__cutting_plane__P23dBm__E0.2J__D20Mb E=22028.741 J feasible=True runtime=3.3s

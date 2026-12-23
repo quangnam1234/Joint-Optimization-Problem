@@ -1,0 +1,11 @@
+16:50:44 START case1_diff__pspsca__cutting_plane__P15dBm__E0.2J__D20Mb
+16:50:45   PS it=10 nfev=152 mesh=1.56e-02 f=23983.8267
+16:50:46   PS it=20 nfev=331 mesh=2.44e-04 f=23983.7280
+16:50:48   PS it=30 nfev=510 mesh=3.81e-06 f=23983.7280
+16:50:48 [JAPQ] it=1 E=23983.728 (fly 11525.9, hover 12457.8) feas=True t_pq=4.6s
+16:50:51   PS it=10 nfev=153 mesh=1.56e-02 f=23983.8267
+16:50:54   PS it=20 nfev=333 mesh=2.44e-04 f=23983.7280
+16:50:55   PS it=30 nfev=513 mesh=3.81e-06 f=23983.7280
+16:50:56 [JAPQ] it=2 E=23983.728 (fly 11525.9, hover 12457.8) feas=True t_pq=7.5s
+16:50:56 [JAPQ] it=2: energy unchanged -> converged
+16:50:56 DONE case1_diff__pspsca__cutting_plane__P15dBm__E0.2J__D20Mb E=23983.728 J feasible=True runtime=12.2s

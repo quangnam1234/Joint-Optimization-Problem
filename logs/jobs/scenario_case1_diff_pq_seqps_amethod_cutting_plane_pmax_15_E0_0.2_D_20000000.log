@@ -1,0 +1,9 @@
+16:50:44 START case1_diff__seqps__cutting_plane__P15dBm__E0.2J__D20Mb
+16:50:48   seqPS sweep=1 f=23983.7280 fevals=434
+16:50:54   seqPS sweep=2 f=23983.7280 fevals=848
+16:50:54 [JAPQ] it=1 E=23983.728 (fly 11525.9, hover 12457.8) feas=True t_pq=10.1s
+16:50:59   seqPS sweep=1 f=23983.7280 fevals=434
+16:51:03   seqPS sweep=2 f=23983.7280 fevals=848
+16:51:03 [JAPQ] it=2 E=23983.728 (fly 11525.9, hover 12457.8) feas=True t_pq=8.9s
+16:51:03 [JAPQ] it=2: energy unchanged -> converged
+16:51:03 DONE case1_diff__seqps__cutting_plane__P15dBm__E0.2J__D20Mb E=23983.728 J feasible=True runtime=19.1s

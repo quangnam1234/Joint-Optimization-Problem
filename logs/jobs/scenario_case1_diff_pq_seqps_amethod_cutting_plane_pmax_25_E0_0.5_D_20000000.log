@@ -1,0 +1,55 @@
+16:51:04 START case1_diff__seqps__cutting_plane__P25dBm__E0.5J__D20Mb
+16:51:12   seqPS sweep=1 f=27037.0443 fevals=1351
+16:51:20   seqPS sweep=2 f=26018.7268 fevals=2673
+16:51:25   seqPS sweep=3 f=25726.0669 fevals=3932
+16:51:30   seqPS sweep=4 f=25511.9752 fevals=5218
+16:51:35   seqPS sweep=5 f=25323.6058 fevals=6492
+16:51:39   seqPS sweep=6 f=25152.3063 fevals=7782
+16:51:44   seqPS sweep=7 f=24997.3194 fevals=9024
+16:51:49   seqPS sweep=8 f=24852.2520 fevals=10260
+16:51:54   seqPS sweep=9 f=24719.0623 fevals=11462
+16:52:00   seqPS sweep=10 f=24598.3231 fevals=12653
+16:52:06   seqPS sweep=11 f=24490.7751 fevals=13827
+16:52:12   seqPS sweep=12 f=24396.9064 fevals=14989
+16:52:17   seqPS sweep=13 f=24315.2325 fevals=16121
+16:52:21   seqPS sweep=14 f=24247.7098 fevals=17226
+16:52:26   seqPS sweep=15 f=24190.9748 fevals=18339
+16:52:30   seqPS sweep=16 f=24142.4108 fevals=19451
+16:52:34   seqPS sweep=17 f=24098.7321 fevals=20548
+16:52:39   seqPS sweep=18 f=24059.3328 fevals=21661
+16:52:43   seqPS sweep=19 f=24023.9486 fevals=22777
+16:52:47   seqPS sweep=20 f=23992.3194 fevals=23862
+16:52:51   seqPS sweep=21 f=23964.1933 fevals=24981
+16:52:56   seqPS sweep=22 f=23939.4121 fevals=26105
+16:53:03   seqPS sweep=23 f=23917.8247 fevals=27177
+16:53:07   seqPS sweep=24 f=23899.4261 fevals=28267
+16:53:11   seqPS sweep=25 f=23884.2488 fevals=29418
+16:53:16   seqPS sweep=26 f=23872.0464 fevals=30512
+16:53:20   seqPS sweep=27 f=23862.5905 fevals=31623
+16:53:24   seqPS sweep=28 f=23855.4412 fevals=32692
+16:53:28   seqPS sweep=29 f=23850.1175 fevals=33743
+16:53:33   seqPS sweep=30 f=23846.1865 fevals=34844
+16:53:37   seqPS sweep=31 f=23843.2978 fevals=35881
+16:53:41   seqPS sweep=32 f=23841.2400 fevals=36929
+16:53:45   seqPS sweep=33 f=23839.8281 fevals=37966
+16:53:49   seqPS sweep=34 f=23838.8972 fevals=38985
+16:53:53   seqPS sweep=35 f=23838.2971 fevals=39993
+16:53:57   seqPS sweep=36 f=23837.9215 fevals=40985
+16:54:01   seqPS sweep=37 f=23837.6980 fevals=41959
+16:54:05   seqPS sweep=38 f=23837.5482 fevals=42943
+16:54:09   seqPS sweep=39 f=23837.4369 fevals=43943
+16:54:13   seqPS sweep=40 f=23837.3522 fevals=44891
+16:54:17   seqPS sweep=41 f=23837.3095 fevals=45824
+16:54:21   seqPS sweep=42 f=23837.2658 fevals=46778
+16:54:25   seqPS sweep=43 f=23837.2181 fevals=47721
+16:54:28   seqPS sweep=44 f=23837.1901 fevals=48641
+16:54:32   seqPS sweep=45 f=23837.1616 fevals=49556
+16:54:36   seqPS sweep=46 f=23837.1346 fevals=50474
+16:54:39   seqPS sweep=47 f=23837.1068 fevals=51372
+16:54:43   seqPS sweep=48 f=23837.0765 fevals=52259
+16:54:46   seqPS sweep=49 f=23837.0379 fevals=53131
+16:54:50   seqPS sweep=50 f=23837.0046 fevals=54044
+16:54:53   seqPS sweep=51 f=23836.9826 fevals=54898
+16:54:53 [JAPQ] it=1 E=23836.983 (fly 16803.6, hover 7033.3) feas=True t_pq=229.9s
+16:54:54 [JAPQ] it=2: serving order unchanged/repeated -> converged
+16:54:54 DONE case1_diff__seqps__cutting_plane__P25dBm__E0.5J__D20Mb E=23836.983 J feasible=True runtime=229.9s

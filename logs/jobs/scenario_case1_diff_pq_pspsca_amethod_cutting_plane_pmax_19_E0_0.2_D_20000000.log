@@ -1,0 +1,35 @@
+16:50:44 START case1_diff__pspsca__cutting_plane__P19dBm__E0.2J__D20Mb
+16:50:44   PS it=10 nfev=25 mesh=1.00e+00 f=25106.4831
+16:50:44   PS it=20 nfev=120 mesh=2.50e-01 f=24524.9084
+16:50:45   PS it=30 nfev=266 mesh=2.50e-01 f=24414.1911
+16:50:46   PS it=40 nfev=422 mesh=2.50e-01 f=24366.5238
+16:50:46   PS it=50 nfev=530 mesh=1.00e+00 f=23295.9948
+16:50:47   PS it=60 nfev=670 mesh=2.50e-01 f=22985.8825
+16:50:49   PS it=70 nfev=863 mesh=2.50e-01 f=22814.5836
+16:50:51   PS it=80 nfev=1044 mesh=6.25e-02 f=22756.4964
+16:50:52   PS it=90 nfev=1217 mesh=6.25e-02 f=22705.7670
+16:50:53   PS it=100 nfev=1413 mesh=1.56e-02 f=22697.8784
+16:50:54   PS it=110 nfev=1605 mesh=1.56e-02 f=22691.8475
+16:50:55   PS it=120 nfev=1807 mesh=1.56e-02 f=22688.3281
+16:50:56   PS it=130 nfev=2003 mesh=3.91e-03 f=22685.8467
+16:50:57   PS it=140 nfev=2179 mesh=1.56e-02 f=22672.3235
+16:50:59   PS it=150 nfev=2398 mesh=3.91e-03 f=22667.3611
+16:51:00   PS it=160 nfev=2574 mesh=3.91e-03 f=22663.7519
+16:51:01   PS it=170 nfev=2751 mesh=3.91e-03 f=22662.4227
+16:51:02   PS it=180 nfev=2972 mesh=9.77e-04 f=22661.3919
+16:51:03   PS it=190 nfev=3175 mesh=9.77e-04 f=22660.9026
+16:51:04   PS it=200 nfev=3361 mesh=9.77e-04 f=22660.8358
+16:51:06   PS it=210 nfev=3581 mesh=2.44e-04 f=22660.7714
+16:51:07   PS it=220 nfev=3784 mesh=2.44e-04 f=22660.7055
+16:51:08   PS it=230 nfev=4003 mesh=6.10e-05 f=22660.6844
+16:51:09   PS it=240 nfev=4169 mesh=6.10e-05 f=22660.6712
+16:51:10   PS it=250 nfev=4349 mesh=6.10e-05 f=22660.6600
+16:51:12   PS it=260 nfev=4555 mesh=1.53e-05 f=22660.6594
+16:51:13   PS it=270 nfev=4731 mesh=1.53e-05 f=22660.6594
+16:51:14   PS it=280 nfev=4918 mesh=1.53e-05 f=22660.6583
+16:51:15   PS it=290 nfev=5115 mesh=3.81e-06 f=22660.6581
+16:51:16   PS it=300 nfev=5311 mesh=3.81e-06 f=22660.6573
+16:51:18   PS it=310 nfev=5490 mesh=3.81e-06 f=22660.6571
+16:51:18 [JAPQ] it=1 E=22660.657 (fly 12302.7, hover 10358.0) feas=True t_pq=34.5s
+16:51:18 [JAPQ] it=2: serving order unchanged/repeated -> converged
+16:51:18 DONE case1_diff__pspsca__cutting_plane__P19dBm__E0.2J__D20Mb E=22660.657 J feasible=True runtime=34.6s

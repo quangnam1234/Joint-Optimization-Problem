@@ -1,0 +1,22 @@
+16:53:16 START case1_id__aqsca__relaxation__P15dBm__E0.2J__D20Mb
+16:53:17 [JAPQ] it=1 E=24970.816 (fly 10063.2, hover 14907.6) feas=True t_pq=0.6s
+16:53:17 [JAPQ] it=2 E=24971.176 (fly 10065.1, hover 14906.1) feas=True t_pq=0.5s
+16:53:18 [JAPQ] it=3 E=24978.968 (fly 10107.2, hover 14871.7) feas=True t_pq=0.5s
+16:53:19 [JAPQ] it=4 E=24970.841 (fly 10063.3, hover 14907.5) feas=True t_pq=0.5s
+16:53:20 [JAPQ] it=5 E=24971.190 (fly 10065.1, hover 14906.1) feas=True t_pq=0.5s
+16:53:20 [JAPQ] it=6 E=24970.986 (fly 10064.3, hover 14906.7) feas=True t_pq=0.5s
+16:53:21 [JAPQ] it=7 E=24978.930 (fly 10107.1, hover 14871.8) feas=True t_pq=0.5s
+16:53:21 [JAPQ] it=8 E=24970.833 (fly 10063.3, hover 14907.6) feas=True t_pq=0.5s
+16:53:22 [JAPQ] it=9 E=24971.163 (fly 10065.0, hover 14906.1) feas=True t_pq=0.4s
+16:53:23 [JAPQ] it=10 E=24979.451 (fly 10109.2, hover 14870.3) feas=True t_pq=0.5s
+16:53:23 [JAPQ] it=11 E=24970.544 (fly 10062.1, hover 14908.4) feas=True t_pq=0.5s
+16:53:24 [JAPQ] it=12 E=24970.809 (fly 10063.2, hover 14907.6) feas=True t_pq=0.5s
+16:53:25 [JAPQ] it=13 E=24991.469 (fly 10139.3, hover 14852.2) feas=True t_pq=0.5s
+16:53:26 [JAPQ] it=14 E=25009.962 (fly 10262.8, hover 14747.1) feas=True t_pq=0.5s
+16:53:27 [JAPQ] it=15 E=24970.940 (fly 10063.7, hover 14907.3) feas=True t_pq=0.5s
+16:53:27 [JAPQ] it=16 E=24970.940 (fly 10063.7, hover 14907.3) feas=True t_pq=0.5s
+16:53:28 [JAPQ] it=17 E=24970.837 (fly 10063.7, hover 14907.1) feas=True t_pq=0.5s
+16:53:29 [JAPQ] it=18 E=24979.436 (fly 10109.1, hover 14870.3) feas=True t_pq=0.5s
+16:53:30 [JAPQ] it=19 E=24970.884 (fly 10063.5, hover 14907.4) feas=True t_pq=0.5s
+16:53:31 [JAPQ] it=20 E=24971.165 (fly 10065.0, hover 14906.1) feas=True t_pq=0.5s
+16:53:31 DONE case1_id__aqsca__relaxation__P15dBm__E0.2J__D20Mb E=24971.165 J feasible=True runtime=14.8s

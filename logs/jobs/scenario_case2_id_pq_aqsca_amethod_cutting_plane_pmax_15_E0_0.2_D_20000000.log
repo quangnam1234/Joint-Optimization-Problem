@@ -1,0 +1,5 @@
+16:52:10 START case2_id__aqsca__cutting_plane__P15dBm__E0.2J__D20Mb
+16:52:10 [JAPQ] it=1 E=3544.443 (fly 0.0, hover 3544.4) feas=True t_pq=0.1s
+16:52:10 [JAPQ] it=2 E=3544.443 (fly 0.0, hover 3544.4) feas=True t_pq=0.1s
+16:52:10 [JAPQ] it=2: energy unchanged -> converged
+16:52:10 DONE case2_id__aqsca__cutting_plane__P15dBm__E0.2J__D20Mb E=3544.443 J feasible=True runtime=0.2s

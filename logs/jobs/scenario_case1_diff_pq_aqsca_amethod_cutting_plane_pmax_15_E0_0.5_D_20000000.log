@@ -1,0 +1,8 @@
+16:51:38 START case1_diff__aqsca__cutting_plane__P15dBm__E0.5J__D20Mb
+16:51:39 [JAPQ] it=1 E=24197.031 (fly 10311.3, hover 13885.7) feas=True t_pq=0.8s
+16:51:40 [JAPQ] it=2 E=24197.255 (fly 10310.9, hover 13886.3) feas=True t_pq=0.7s
+16:51:41 [JAPQ] it=3 E=24192.438 (fly 10311.3, hover 13881.1) feas=True t_pq=0.7s
+16:51:41 [JAPQ] it=4 E=24180.537 (fly 10311.3, hover 13869.3) feas=True t_pq=0.4s
+16:51:41 [JAPQ] it=5 E=24172.862 (fly 10302.9, hover 13870.0) feas=True t_pq=0.3s
+16:51:41 [JAPQ] it=6: serving order unchanged/repeated -> converged
+16:51:41 DONE case1_diff__aqsca__cutting_plane__P15dBm__E0.5J__D20Mb E=24172.862 J feasible=True runtime=3.0s

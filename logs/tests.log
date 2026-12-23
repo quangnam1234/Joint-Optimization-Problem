@@ -1,0 +1,25 @@
+[PASS] p(1) solves l~(p)=0, eq.(18)  p1=0.09962 W = 19.983 dBm
+[PASS] P~max = min(p1, Pmax)  
+[PASS] l~(p) decreasing in p (Sec. IV text after (16))  
+[PASS] l0 = lim_{p->0} l(p)  l0=1196.95 m
+[PASS] l(l^{-1}(d)) = d (eq. 35, Lambert W_-1)  
+[PASS] p*T = E0 on the boundary (constraint (12f) active)  
+[PASS] y(l0) = 1  y1=6.9315e-03
+[PASS] f~(x) of (23) concave and increasing  
+[PASS] f~' analytic = finite difference  
+[PASS] g increasing on (0,1)  y0=0.12103
+      Lemma 2 approx. rel. error at y=0.0069: +0.71%
+      Lemma 2 approx. rel. error at y=0.05: +2.10%
+      Lemma 2 approx. rel. error at y=0.2: +7.02%
+      Lemma 2 approx. rel. error at y=0.5: +24.67%
+      Lemma 2 approx. rel. error at y=0.9: +78.56%
+[PASS] g', g'' analytic = finite difference  
+[PASS] eq.(42) printed  (+g''/2): global upper bound=False, convex=False  (expected: only the corrected sign satisfies them)
+[PASS] eq.(42) corrected(-g''/2): global upper bound=True, convex=True  (expected: only the corrected sign satisfies them)
+[PASS] eq.(41) g~ convex and non-decreasing  
+[PASS] tangent-cut model of g~ accurate (<0.1%)  max rel err=7.92e-04
+[PASS] Cutting-Plane TSP = brute-force optimum (N=7, 12 instances)  
+[PASS] relaxation of A returns a valid permutation, never shorter than optimum  
+[PASS] pattern search converges on a box-constrained quadratic  fevals=357
+
+18/18 checks passed
